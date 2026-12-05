@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 820" width="375" height="820" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="375" height="820" fill="#f8fafc" rx="16"/>
+  <!-- Mobile Top Bar -->
+  <rect x="14" y="14" width="347" height="48" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="28" y="43" font-size="14" font-weight="700" fill="#0f172a">Daulet.dev</text>
+  <rect x="190" y="25" width="76" height="26" fill="#e2e8f0" rx="6"/>
+  <text x="200" y="42" font-size="11" font-weight="600" fill="#0f172a">EN|RU|KZ</text>
+  <rect x="274" y="25" width="38" height="26" fill="#0f172a" rx="6"/>
+  <text x="281" y="42" font-size="10" fill="#ffffff">Mode</text>
+  <rect x="320" y="25" width="30" height="26" fill="#e2e8f0" rx="6"/>
+  <text x="328" y="43" font-size="14" font-weight="700" fill="#0f172a">≡</text>
+
+  <!-- Hero -->
+  <rect x="14" y="76" width="347" height="148" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="28" y="102" font-size="10" font-weight="600" fill="#2563eb">KBTU • INFO SYSTEMS (2024–2028)</text>
+  <text x="28" y="128" font-size="18" font-weight="700" fill="#0f172a">Daulet Tanirberdi</text>
+  <text x="28" y="150" font-size="13" fill="#334155">Aspiring Backend Developer</text>
+  <rect x="28" y="168" width="148" height="34" fill="#2563eb" rx="6"/>
+  <text x="58" y="189" font-size="12" font-weight="600" fill="#ffffff">View Projects</text>
+  <rect x="188" y="168" width="148" height="34" fill="#ffffff" stroke="#94a3b8" rx="6"/>
+  <text x="226" y="189" font-size="12" font-weight="600" fill="#0f172a">GitHub</text>
+
+  <!-- Stacked Bento Cards -->
+  <rect x="14" y="238" width="347" height="96" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="28" y="264" font-size="14" font-weight="700" fill="#0f172a">About &amp; Hobbies</text>
+  <text x="28" y="286" font-size="11" fill="#475569">KBTU (2024–2028) • School No. 142</text>
+  <text x="28" y="306" font-size="11" fill="#475569">Hobbies: Swimming, Watching Movies</text>
+
+  <rect x="14" y="346" width="347" height="96" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="28" y="372" font-size="14" font-weight="700" fill="#0f172a">Experience &amp; Achievements</text>
+  <text x="28" y="394" font-size="11" fill="#475569">Tele2/Altel Customer Service (6+ months)</text>
+  <text x="28" y="414" font-size="11" fill="#475569">City Math Olympiad • Swimming Competition</text>
+
+  <rect x="14" y="454" width="347" height="88" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="28" y="480" font-size="14" font-weight="700" fill="#0f172a">Selected Learning Areas</text>
+  <text x="28" y="502" font-size="11" fill="#475569">Software Eng • Info Systems • ML</text>
+  <text x="28" y="522" font-size="11" fill="#475569">Cybersecurity • OOP • Web Dev • Algorithms</text>
+
+  <!-- Projects (Stacked) -->
+  <text x="18" y="568" font-size="15" font-weight="700" fill="#0f172a">Projects (Stacked Cards)</text>
+  <rect x="14" y="580" width="347" height="72" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="28" y="604" font-size="13" font-weight="700" fill="#0f172a">1. Student Marketplace</text>
+  <text x="28" y="624" font-size="11" fill="#475569">Python • Flask • PostgreSQL • Docker</text>
+  <text x="264" y="624" font-size="11" font-weight="600" fill="#2563eb">[GitHub →]</text>
+
+  <rect x="14" y="662" width="347" height="64" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="28" y="686" font-size="13" font-weight="700" fill="#0f172a">2. Room Booking System  ... (3–5 below)</text>
+  <text x="28" y="706" font-size="11" fill="#475569">Cards 2–5 stack vertically with 16px gap</text>
+
+  <!-- Footer -->
+  <rect x="14" y="742" width="347" height="60" fill="#0f172a" rx="10"/>
+  <text x="28" y="766" font-size="11" fill="#e2e8f0">GitHub: github.com/daulet-tn</text>
+  <text x="28" y="786" font-size="10" fill="#94a3b8">Privacy Notice: Static site, no personal data collected.</text>
+</svg>

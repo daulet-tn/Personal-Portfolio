@@ -1,0 +1,27 @@
+flowchart LR
+  Visitor(["Visitor / Recruiter / Teacher"])
+  MobileUser(["Mobile Visitor"])
+
+  subgraph Portfolio["Personal Portfolio Website (Static Web App)"]
+    UC1(["UC-01: View Hero & Career Goal"])
+    UC2(["UC-02: Switch Language (EN / RU / KZ)"])
+    UC3(["UC-03: Switch Light / Dark Theme"])
+    UC4(["UC-04: Read About, Experience & Achievements"])
+    UC5(["UC-05: View Selected Learning Areas"])
+    UC6(["UC-06: Browse 5 Project Cards & Tech Tags"])
+    UC7(["UC-07: Open Verified GitHub Links"])
+    UC8(["UC-08: Read Privacy Notice"])
+    UC9(["UC-09: Use Mobile Navigation Menu"])
+  end
+
+  Visitor --> UC1
+  Visitor --> UC2
+  Visitor --> UC3
+  Visitor --> UC4
+  Visitor --> UC5
+  Visitor --> UC6
+  Visitor --> UC7
+  Visitor --> UC8
+
+  MobileUser --> UC9
+  MobileUser -.-> Visitor

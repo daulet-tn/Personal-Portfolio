@@ -1,0 +1,19 @@
+flowchart TD
+  Browser["Web Browser (Desktop / Mobile)"]
+
+  subgraph StaticSite["Static Website (InfinityFree HTTPS)"]
+    HTML["index.html\nSemantic Sections & data-i18n"]
+    CSS["css/styles.css\nBento Grid, Themes & Animations"]
+    MainJS["js/main.js\nNavigation, Theme & Scroll Reveal"]
+    I18nJS["js/translations.js\nEN / RU / KZ Text & Metadata"]
+  end
+
+  Storage[("Browser localStorage\nlang, theme")]
+  GitHub["External: GitHub\nProfile & Verified Project Repos"]
+
+  Browser -->|Loads| HTML
+  HTML -->|Applies| CSS
+  HTML -->|Runs| MainJS
+  MainJS -->|Reads| I18nJS
+  MainJS <-->|Saves / Reads| Storage
+  HTML -->|Opens safely in new tab| GitHub
