@@ -242,6 +242,7 @@ main {
   grid-template-columns: 1.25fr 1fr;
   gap: 32px;
   align-items: center;
+  min-width: 0;
 }
 
 .hero-eyebrow {
@@ -406,6 +407,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
 }
 
 .card-header h2,
@@ -457,6 +459,8 @@ main {
   background: var(--surface-alt);
   border: 1px solid var(--border);
   color: var(--text);
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .pill-accent {
@@ -525,6 +529,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 

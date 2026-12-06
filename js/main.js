@@ -87,6 +87,14 @@
       }
     });
 
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-aria");
+      const text = targetDict[key] || enDict[key];
+      if (text) {
+        el.setAttribute("aria-label", text);
+      }
+    });
+
     langButtons.forEach(function (btn) {
       const isActive = btn.getAttribute("data-lang") === safeLang;
       btn.classList.toggle("active", isActive);
