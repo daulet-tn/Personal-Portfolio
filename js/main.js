@@ -153,7 +153,15 @@
   const revealElements = document.querySelectorAll(".reveal");
   const sections = document.querySelectorAll("main section[id]");
 
+  function setActiveNav(sectionId) {
+    navLinks.forEach(function (link) {
+      link.classList.toggle("active", link.getAttribute("data-section") === sectionId);
+    });
+  }
+
   if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-ready");
+
     const revealObserver = new IntersectionObserver(
       function (entries, observer) {
         entries.forEach(function (entry) {
@@ -174,10 +182,7 @@
       function (entries) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
-            const id = entry.target.getAttribute("id");
-            navLinks.forEach(function (link) {
-              link.classList.toggle("active", link.getAttribute("data-section") === id);
-            });
+            setActiveNav(entry.target.getAttribute("id"));
           }
         });
       },
@@ -187,9 +192,17 @@
     sections.forEach(function (section) {
       navObserver.observe(section);
     });
-  } else {
-    revealElements.forEach(function (el) {
-      el.classList.add("is-visible");
-    });
+
+    window.addEventListener(
+      "scroll",
+      function () {
+        const atBottom =
+          window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) {
+          setActiveNav("contact");
+        }
+      },
+      { passive: true }
+    );
   }
 })();

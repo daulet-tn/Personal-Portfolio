@@ -636,15 +636,15 @@ main {
 }
 
 /* =========================================================
-   Simple Scroll Reveal Animation
+   Simple Scroll Reveal Animation (Progressive Enhancement)
    ========================================================= */
-.reveal {
+.js-ready .reveal {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
-.reveal.is-visible {
+.js-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -654,7 +654,8 @@ main {
     scroll-behavior: auto;
   }
 
-  .reveal {
+  .reveal,
+  .js-ready .reveal {
     opacity: 1;
     transform: none;
     transition: none;
