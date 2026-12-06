@@ -143,6 +143,7 @@ Personal-Portfolio/
 ## 7. Navigation System
 
 - **Sticky Header:** The `<header>` stays at the top of the screen so visitors can jump between `#about`, `#experience`, `#learning`, `#projects`, and `#contact` at any time.
+- **Active Section Highlighting:** Using `IntersectionObserver`, the navbar highlights the link matching the section currently in view.
 - **Smooth Scrolling:** CSS `scroll-behavior: smooth` (disabled if `prefers-reduced-motion: reduce` is active) moves smoothly to each section.
 - **Mobile Menu:** Below `768px` width, the horizontal links collapse into a simple hamburger button (`aria-expanded`, `aria-controls`). Clicking a link or pressing `Escape` closes the menu.
 - **Keyboard Support:** All links and buttons are native `<a href>` and `<button>` elements with visible `:focus-visible` outlines.
@@ -167,6 +168,7 @@ Personal-Portfolio/
 ## 9. Light and Dark Theme System
 
 - **CSS Variables:** `css/styles.css` defines color tokens in `:root` for Light Mode (default) and overrides them under `[data-theme="dark"]` for Dark Mode.
+- **System Theme Auto-Detection:** On a visitor's first visit (when no saved theme exists in `localStorage`), `js/main.js` checks `window.matchMedia("(prefers-color-scheme: dark)")` and applies the matching theme automatically.
 - **Contrast:** Both themes use high-contrast text and background pairs (at least `4.5:1` ratio) to meet `NFR-03`.
 - **Toggle Button:** A single button in the header switches `data-theme` on `<html>` and updates its icon and `aria-pressed` label.
 

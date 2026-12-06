@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daulet Tanirberdi — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Daulet Tanirberdi, KBTU Information Systems student (2024–2028) aiming to become a Backend Developer.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Daulet Tanirberdi Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Daulet.dev</span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav_about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav_experience">Experience</a></li>
+          <li><a href="#learning" class="nav-link" data-section="learning" data-i18n="nav_learning">Learning</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav_projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KZ</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark and light theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="menu-toggle" class="icon-btn menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-card reveal">
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="hero_eyebrow">KBTU • Information Systems (2024–2028)</p>
+        <h1 class="hero-title" data-i18n="hero_name">Daulet Tanirberdi</h1>
+        <p class="hero-subtitle" data-i18n="hero_goal">Aspiring Backend Developer</p>
+        <p class="hero-summary" data-i18n="hero_summary">
+          University student building reliable software systems, clean databases, and backend applications.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">View Projects</a>
+          <a href="https://github.com/daulet-tn" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            <span data-i18n="hero_btn_github">GitHub Profile</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Creative CSS Graphic (replaces personal photo) -->
+      <div class="hero-graphic" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="code-card">
+          <div class="code-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <pre class="code-preview"><code><span class="c-key">student</span>: <span class="c-str">"Daulet Tanirberdi"</span>
+<span class="c-key">university</span>: <span class="c-str">"KBTU"</span>
+<span class="c-key">major</span>: <span class="c-str">"Information Systems"</span>
+<span class="c-key">period</span>: <span class="c-str">"2024–2028"</span>
+<span class="c-key">goal</span>: <span class="c-str">"Backend Developer"</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid: About, Experience, Learning -->
+    <div class="bento-grid">
+      <section id="about" class="bento-card reveal">
+        <div class="card-header">
+          <span class="card-badge" data-i18n="about_badge">Profile</span>
+          <h2 data-i18n="about_title">About Me</h2>
+        </div>
+        <p class="card-text" data-i18n="about_education">
+          I am studying Information Systems at KBTU (2024–2028). Before university, I studied at School No. 142.
+        </p>
+        <p class="card-text" data-i18n="about_goal">
+          My career goal is to become a Backend Developer.
+        </p>
+        <div class="hobbies-box">
+          <h3 class="sub-heading" data-i18n="hobbies_title">Hobbies</h3>
+          <div class="pill-group">
+            <span class="pill" data-i18n="hobby_1">Swimming</span>
+            <span class="pill" data-i18n="hobby_2">Watching movies</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="bento-card reveal">
+        <div class="card-header">
+          <span class="card-badge" data-i18n="exp_badge">Background</span>
+          <h2 data-i18n="exp_title">Experience &amp; Achievements</h2>
+        </div>
+        <ul class="timeline-list">
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <strong data-i18n="exp_work_title">Tele2/Altel — Customer Service</strong>
+              <p class="muted-text" data-i18n="exp_work_desc">More than 6 months of work experience helping customers solve issues clearly.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <strong data-i18n="ach_1_title">City Math Olympiad</strong>
+              <p class="muted-text" data-i18n="ach_1_desc">Took part in a city-level mathematics olympiad.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <strong data-i18n="ach_2_title">Local Swimming Competition</strong>
+              <p class="muted-text" data-i18n="ach_2_desc">Took part in a local swimming competition.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="learning" class="bento-card reveal">
+        <div class="card-header">
+          <span class="card-badge" data-i18n="learning_badge">KBTU</span>
+          <h2 data-i18n="learning_title">Selected Learning Areas</h2>
+        </div>
+        <p class="card-text" data-i18n="learning_intro">
+          Selected university subjects and learning areas in Information Systems:
+        </p>
+        <ul class="learning-pills">
+          <li class="pill pill-accent" data-i18n="subj_1">Software Engineering</li>
+          <li class="pill pill-accent" data-i18n="subj_2">Basics of Information Systems</li>
+          <li class="pill pill-accent" data-i18n="subj_3">Machine Learning</li>
+          <li class="pill pill-accent" data-i18n="subj_4">Cybersecurity</li>
+          <li class="pill pill-accent" data-i18n="subj_5">Object-Oriented Programming</li>
+          <li class="pill pill-accent" data-i18n="subj_6">Web Development</li>
+          <li class="pill pill-accent" data-i18n="subj_7">Algorithms and Data Structures</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section reveal">
+      <div class="section-heading">
+        <span class="card-badge" data-i18n="projects_badge">Portfolio</span>
+        <h2 data-i18n="projects_title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card project-span-2 reveal">
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <a href="https://github.com/App1epli/Student-Marketplace" class="project-link" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btn_view_github">View on GitHub</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+          <h3 class="project-title">Student Marketplace</h3>
+          <p class="project-desc" data-i18n="proj_1_desc">
+            A university marketplace where students can buy and sell products. My contribution includes database optimization, PostgreSQL indexes, migration fixes, listing management, seller commission, and promotions.
+          </p>
+          <ul class="tech-tags" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>Docker</li>
+          </ul>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card project-span-2 reveal">
+          <div class="project-top">
+            <span class="project-num">02</span>
+          </div>
+          <h3 class="project-title">Room Booking System</h3>
+          <p class="project-desc" data-i18n="proj_2_desc">
+            A university project for booking rooms. The system checks booking time and prevents overlapping bookings.
+          </p>
+          <ul class="tech-tags" aria-label="Technologies used">
+            <li>Python</li>
+          </ul>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card project-span-2 reveal">
+          <div class="project-top">
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="project-title">Machine Learning</h3>
+          <p class="project-desc" data-i18n="proj_3_desc">
+            A university project that uses student data to predict academic performance.
+          </p>
+          <ul class="tech-tags" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Scikit-learn</li>
+          </ul>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card project-span-3 reveal">
+          <div class="project-top">
+            <span class="project-num">04</span>
+            <a href="https://github.com/daulet-tn/Web-dev.project" class="project-link" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btn_view_github">View on GitHub</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+          <h3 class="project-title">Serpin tau</h3>
+          <p class="project-desc" data-i18n="proj_4_desc">
+            A full-stack university team project. Users can find mountain tours, register for tours, and share their hiking experiences.
+          </p>
+          <ul class="tech-tags" aria-label="Technologies used">
+            <li>Django</li>
+            <li>Django REST Framework</li>
+            <li>Angular</li>
+            <li>SQLite</li>
+            <li>JWT</li>
+          </ul>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card project-span-3 reveal">
+          <div class="project-top">
+            <span class="project-num">05</span>
+            <a href="https://github.com/daulet-tn/OOP" class="project-link" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btn_view_github">View on GitHub</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+          <h3 class="project-title">User Role Management System</h3>
+          <p class="project-desc" data-i18n="proj_5_desc">
+            A Java university management system with different user roles. It supports course registration, marks, messages, and academic management.
+          </p>
+          <ul class="tech-tags" aria-label="Technologies used">
+            <li>Java</li>
+            <li>OOP</li>
+            <li>PlantUML</li>
+            <li>Design Patterns</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-card reveal">
+      <div>
+        <span class="card-badge" data-i18n="contact_badge">Links</span>
+        <h2 data-i18n="contact_title">Public Contact</h2>
+        <p class="card-text" data-i18n="contact_desc">
+          You can view my repositories and code on my public GitHub profile.
+        </p>
+      </div>
+      <a href="https://github.com/daulet-tn" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="contact_btn">github.com/daulet-tn</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M7 17L17 7M7 7h10v10"></path>
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" data-i18n="footer_copy">© 2026 Daulet Tanirberdi · KBTU Information Systems</p>
+      <p class="privacy-note" data-i18n="privacy_notice">
+        Privacy Notice: This is a static personal portfolio website. It does not directly collect, track, or store any personal information, and it uses localStorage only in your browser to remember your language and theme choices. However, the hosting provider (InfinityFree) may record standard technical server logs (such as IP addresses and access times) when you visit the site.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
