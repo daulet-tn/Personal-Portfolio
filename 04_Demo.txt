@@ -1,0 +1,9 @@
+Public Website URL: https://daulet-portfolio.free.je
+GitHub Repository URL: https://github.com/daulet-tn/Personal-Portfolio
+Latest Commit ID: bc6059fc3c89cd6a30a28c8ffc0183ad1624dbd9 (bc6059f)
+
+Known Limitations:
+- Static website only (no database, no login system, no contact form).
+- Free InfinityFree hosting may record standard technical server logs.
+- Two projects (Room Booking System and Machine Learning) have no public GitHub repository links.
+- Live HTTPS/SSL and full live browser checks are still pending manual verification.

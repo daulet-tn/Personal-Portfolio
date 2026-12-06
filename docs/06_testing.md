@@ -20,7 +20,7 @@
 | **AC-07:** Selected learning areas show only verified KBTU subjects | `FR-12` | `TC-11` | Pending Manual Test |
 | **AC-08:** Main GitHub link (`https://github.com/daulet-tn`) opens safely in a new tab | `FR-09`, `NFR-05` | `TC-12`, `TC-15` | Passed (Static `rel` Check) / Pending Manual Test (Click) |
 | **AC-09:** Short privacy statement is visible in footer/Links section | `FR-13`, `NFR-04` | `TC-12`, `TC-15` | Passed (Static Privacy Check) / Pending Manual Test (Visual) |
-| **AC-10:** Mobile (`375px`) works with readable text, tap targets, and zero horizontal overflow | `FR-10`, `NFR-01` | `TC-13` | Pending Manual Test |
+| **AC-10:** Mobile (`375px`) works with readable text, tap targets, and zero horizontal overflow | `FR-10`, `NFR-01` | `TC-13` | Passed (Safari Mobile Menu & Live `393x852`) / Pending (`768px`, `1280px`) |
 
 ---
 
@@ -40,12 +40,12 @@
 | **TC-10** | `FR-08`, `AC-05` | Inspect project tech tags and GitHub links | Verified tech tags shown; links appear only on *Student Marketplace*, *Serpin tau*, and *User Role Management System*. | Static HTML check confirmed 3 project repo links + 2 main profile links (`5` total `target="_blank"` links). | **Passed (Static)** / **Pending Manual Test (Click)** |
 | **TC-11** | `FR-05`, `FR-06`, `FR-12`, `AC-06`, `AC-07` | Review About, Experience, Achievements, and Learning Portfolio | Shows School No. 142, Tele2/Altel (6+ mo), Math Olympiad, Swimming Competition, hobbies, and 7 learning areas. | Not yet tested in a live browser. | **Pending Manual Test** |
 | **TC-12** | `FR-09`, `FR-13`, `AC-08`, `AC-09` | Click main GitHub link and read footer privacy notice | Opens `https://github.com/daulet-tn` in a new tab; privacy notice is visible and translated. | Not yet tested in a live browser. | **Pending Manual Test** |
-| **TC-13** | `FR-10`, `NFR-01`, `AC-10` | Test responsive layout at `375px` (mobile), `768px` (tablet), and `1280px` (desktop) in EN, RU, and KZ, plus mobile menu | Zero horizontal overflow, readable text, and working mobile hamburger menu at `375px`. | User manually confirmed the mobile menu in Safari (`Passed`). Responsive `375px`, `768px`, and `1280px` layout checks are not yet confirmed. | **Passed (Mobile Menu)** / **Pending Manual Test (Layouts)** |
+| **TC-13** | `FR-10`, `NFR-01`, `AC-10` | Test responsive layout at `375px` (mobile), `768px` (tablet), and `1280px` (desktop) in EN, RU, and KZ, plus mobile menu | Zero horizontal overflow, readable text, and working mobile hamburger menu. | User confirmed mobile menu in Safari and live mobile layout at `393 x 852` px (`Passed`, screenshot saved). Tablet (`768px`) and desktop (`1280px`) checks remain pending. | **Passed (Mobile)** / **Pending Manual Test (`768px`, `1280px`)** |
 | **TC-14** | `NFR-03` | Test keyboard navigation (`Tab`, `Enter`, `Escape`) and color contrast (`>= 4.5:1`) | All controls are reachable via `Tab`, `Escape` closes mobile menu, focus outlines are visible, contrast >= 4.5:1. | Not yet tested in a live browser / contrast tool. | **Pending Manual Test** |
 | **TC-15** | `NFR-04`, `NFR-05` | Static security and privacy scan of HTML, CSS, and JS | `0` missing `rel="noopener noreferrer"`, no `eval()`, no `innerHTML`, no secrets, no `mailto:`/`tel:`/CV. | Automated Node scan: `5` `target="_blank"` links, `0` missing `noopener noreferrer`, `usesEval: false`, `usesInnerHTML: false`, `hasSecrets: false`, `hasMailto: false`, `hasTel: false`. | **Passed (Automated)** |
 | **TC-16** | `NFR-06` | Check total file weight and JS syntax | Core assets under `2 MB` and zero JS syntax errors. | `node --check` passed (`0` errors). Total core size: `51,577 bytes` (`50.37 KB`): `index.html` (`16.2 KB`), `styles.css` (`13.3 KB`), `translations.js` (`16.1 KB`), `main.js` (`6.0 KB`). | **Passed (Automated)** |
 | **TC-17** | `NFR-01`, `NFR-02` | Browser compatibility check (Chrome, Safari, Firefox) | Layout, CSS Grid, CSS variables, and JS work across major browsers. | Not yet tested across browsers. | **Pending Manual Test** |
-| **TC-18** | `NFR-05` | Verify HTTPS on live InfinityFree deployment | Site loads over `https://` with valid SSL and no mixed-content warnings. | Deployment not performed yet (scheduled after Task 6 review). | **Pending Manual Test** |
+| **TC-18** | `NFR-05` | Verify HTTPS on live InfinityFree deployment | Site loads over `https://` with valid SSL and no mixed-content warnings. | User manually confirmed in Safari that `https://daulet-portfolio.free.je` opens via HTTPS with no browser warning, CSS/JS load, EN/KZ and Dark theme display correctly (screenshots saved). | **Passed** |
 
 ---
 
